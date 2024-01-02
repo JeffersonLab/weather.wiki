@@ -1,1 +1,1 @@
-See Page Navigator to select pages.
+See Pages navigation pane to select page.
