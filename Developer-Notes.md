@@ -15,6 +15,7 @@ The National Weather Service provides data, though only the alerts API has been 
 | [mobile.weather.gov](https://mobile.weather.gov/wtf/MapClick.php?rand=7804.474287807925&lat=37.08&lon=-76.48&FcstType=digitalJSON) | Mobile hourly JSON data;  Not advertised well so literally stumbled on it after trying everything else, but contains actual hourly data with conditions and icons! | 
 
 See Also
+- [AccuWeather API](https://developer.accuweather.com/)
 - [NWS Icons](https://w1.weather.gov/xml/current_obs/weather.php)
 - [NWS XML Request Generator](https://graphical.weather.gov/xml/sample_products/browser_interface/ndfdXML.htm)
 - [NWS JSON Request Generator](https://www.weather.gov/documentation/services-web-api)
