@@ -4,6 +4,7 @@ The nicest APIs historically have been available from Weather Channel and AccuWe
 
 The National Weather Service provides data, though only the alerts API has been historically reliable / stable.  The animated radar gif of the local weather station (Wakefield) is nice, but the URL has changed over the years.  There are numerous APIs at the NWS and most are half-baked, unreliable, incomplete, slow, or overly complicated.   Initially I attempted to use NWS data exclusively but it wasn't sufficient.  Circling back a decade later it looks like it might finally be useable now for forecast data (though it's still not robust or completely classified as "production").  The endpoints I've stumbled on so far include:
 
+## NWS Data APIs
 | URL| Description |
 |----|-------------|
 | [api.weather.gov/alerts](https://api.weather.gov/alerts/active?zone=VAC700) | Alert data JSON |
@@ -14,7 +15,7 @@ The National Weather Service provides data, though only the alerts API has been 
 | [graphical.weather.gov/.../...client.php](https://graphical.weather.gov/xml/sample_products/browser_interface/ndfdXMLclient.php?whichClient=NDFDgen&lat=37.08&lon=-76.51&product=time-series&begin=2024-01-02T15%3A00%3A00&end=2024-01-04T00%3A00%3A00&Unit=e&temp=temp&qpf=qpf&snow=snow&wspd=wspd&wdir=wdir&sky=sky&wx=wx&icons=icons&rh=rh&conhazo=conhazo&ptotsvrtstm=ptotsvrtstm&wwa=wwa&wgust=wgust) | Hourly XML forecast.  Very wonky though as each additional parameter you add often is assigned to a separate time series that is updated at a different frequency.  For example precipitation probability is updated no more frequently than every 12 hours whereas condition icons are updated every 3 hours.  Frustrating to use and ultimately doesn't cut it.  **Note**: You must update begin and end params accordingly. |
 | [mobile.weather.gov](https://mobile.weather.gov/wtf/MapClick.php?rand=7804.474287807925&lat=37.08&lon=-76.48&FcstType=digitalJSON) | Mobile hourly JSON data;  Not advertised well so literally stumbled on it after trying everything else, but contains actual hourly data with conditions and icons! | 
 
-See Also
+## See Also
 - [AccuWeather API](https://developer.accuweather.com/)
 - [NWS Icons](https://w1.weather.gov/xml/current_obs/weather.php)
 - [NWS XML Request Generator](https://graphical.weather.gov/xml/sample_products/browser_interface/ndfdXML.htm)
