@@ -1,6 +1,6 @@
 # Where to get weather data
 
-The nicest APIs historically have been available from Weather Channel and AccuWeather.  This app initially used Weather Channel data around 2015-ish?   Then switched to AccuWeather around 2019 when the Weather Channel data became too restricted.  As of Fall 2025 AccuWeather is no longer an option for casual use either.  Fortunately the National Weather Service (NWS) forecast data is good enough.
+The nicest APIs historically have been available from Weather Channel and AccuWeather.  This app initially used Weather Channel data around 2015-ish?   Then switched to AccuWeather around 2019 when the Weather Channel data became too restricted.  As of Fall 2025 AccuWeather is no longer an option for casual use either.  Fortunately the National Weather Service (NWS) forecast data is good enough now.
 
 The National Weather Service provides data, though only the alerts API has been historically reliable / stable.  The animated radar gif of the local weather station (Wakefield) is nice, but the URL has changed over the years.  There are numerous APIs at the NWS and most are half-baked, unreliable, incomplete, slow, or overly complicated.   Initially I attempted to use NWS data exclusively but it wasn't sufficient.  Circling back a decade later it looks like it might finally be useable now for forecast data (though it's still not robust or completely classified as "production").  The endpoints I've stumbled on so far include:
 
