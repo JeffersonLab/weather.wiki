@@ -20,7 +20,9 @@ The National Weather Service provides data, though only the alerts API has been 
 **Note**: JLab is located at lat,lon: 37.09,-76.48
 
 ## See Also
-- [AccuWeather API](https://developer.accuweather.com/)
+- [NWS API Docs](https://www.weather.gov/documentation/services-web-api)
+- [AccuWeather API Docs](https://developer.accuweather.com/)
+- [Weather Channel API Docs](https://developer.weather.com/)
 - [NWS Icons](https://w1.weather.gov/xml/current_obs/weather.php)
 - [NWS XML Request Generator](https://graphical.weather.gov/xml/sample_products/browser_interface/ndfdXML.htm)
 - [NWS JSON Request Generator](https://www.weather.gov/documentation/services-web-api)
